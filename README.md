@@ -1,6 +1,6 @@
-# Hi, I'm Muhammad Ayuba Bello (Mab) 👋
+# Hi, I'm Muhammad Faisal Ayuba Bello (devmab) 👋
 
-### AI/ML Engineer | Machine Learning & Computer Vision | AI Application Developer | Software Engineer
+### AI/ML Engineer | Computer Vision | Software Engineer
 
 I am an AI/ML Engineer passionate about building intelligent systems that solve real-world problems. My work spans Machine Learning, Computer Vision, Applied AI, and Software Engineering, with a focus on transforming research and ideas into practical, production-oriented applications.
 
